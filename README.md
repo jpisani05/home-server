@@ -16,9 +16,9 @@ El proyecto comienza en un entorno local y luego migra a hardware real.
 
 ## Objetivos del proyecto
 
-* Diseñar un home server productivo
+* Diseñar un home server
 * Automatizar el deploy de aplicaciones
-* Operar servicios con buenas prácticas
+* Operar servicios
 * Integrar una aplicación real (Java + Spring Boot)
 * Documentar decisiones técnicas
 
